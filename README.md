@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Shivratna Waghmode 👋
 
-<!--
-**shivratna26/shivratna26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst skilled in SQL, Python, Excel and Power BI.
 
-Here are some ideas to get you started:
+I specialize in analyzing business data and building dashboards that help organizations make better decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills
+
+• SQL  
+• Python (Pandas, NumPy)  
+• Excel  
+• Power BI  
+• Data Cleaning  
+• Data Visualization  
+
+---
+
+## Projects
+
+• Ecommerce Revenue Intelligence  
+• Customer Revenue Retention Analysis  
+• Ecommerce Sales Dashboard  
+• Telco Churn Analysis  
+
+Portfolio:
+https://github.com/shivratna26/data-analytics-portfolio
+
+---
+
+## Certifications
+
+IBM Data Analyst Professional Certificate
+
+Certificates:
+https://github.com/shivratna26/data-analytics-certifications
